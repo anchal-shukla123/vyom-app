@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Vyom",
+    "slug": "vyom",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "newArchEnabled": false,
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF4D6D"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vyom.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Vyom uses your camera for livestreaming and virtual try-on previews.",
+        "NSMicrophoneUsageDescription": "Vyom uses your microphone when you host a livestream."
+      }
+    },
+    "android": {
+      "package": "com.vyom.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "vyom"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-dev-client",
+      "expo-notifications",
+      "expo-secure-store",
+      "expo-web-browser",
+      "react-native-compressor",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.16562910590-i17ehmh7tc6o8t8fkhhn2573knall7qu"
+        }
+      ]
+    ],
+    "scheme": "vyom",
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "2e86a580-c7f1-4972-85b0-5a20674cdf07"
+      }
+    },
+    "owner": "anchal2005"
+  }
+}
